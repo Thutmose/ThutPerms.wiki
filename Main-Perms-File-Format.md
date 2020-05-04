@@ -30,7 +30,7 @@ This is the default file, which is generated in config/thutperms/, it can either
 
 ## Root Values:
 
--  `groups` - this is the list of user-generated groups
+-  `groups` - this is the list of user-generated groups, use `/add_group <name>` to add to this list
 -  `initial` - this is the group that applies for players, who are not OP*, and are not in another group
 -  `mods` - similar to `initial`, but for OP* players.
 
