@@ -2,6 +2,9 @@
 
 This is the default file, which is generated in config/thutperms/, it can either be edited directly, or via commands
 
+If this is edited directly, use `/reload_perms` to apply the changes ingame!
+
+
 ```json
 {
   "groups": [],
